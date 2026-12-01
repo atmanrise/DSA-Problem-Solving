@@ -45,9 +45,9 @@ Output: 21
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 7.6 MB  
-**Submitted:** 2026-12-01T17:15:59.695Z  
+**Runtime:** 1 ms (beats 74.62%)  
+**Memory:** 8.6 MB (beats 28.34%)  
+**Submitted:** 2026-12-01T17:16:06.676Z  
 
 ```cpp
 #include <climits>
