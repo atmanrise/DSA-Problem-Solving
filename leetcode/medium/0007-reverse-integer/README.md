@@ -47,7 +47,7 @@ Output: 21
 **Language:** C++  
 **Runtime:** 1 ms (beats 74.62%)  
 **Memory:** 8.6 MB (beats 28.34%)  
-**Submitted:** 2026-12-01T17:16:06.676Z  
+**Submitted:** 2026-12-01T17:15:07.622Z  
 
 ```cpp
 #include <climits>
