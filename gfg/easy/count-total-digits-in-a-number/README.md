@@ -25,21 +25,19 @@ Explanation: The number of digits in 99999 is 5.
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T16:12:44.859Z  
+**Submitted:** 2026-12-01T16:18:49.547Z  
 
 ```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
 class Solution {
   public:
     int countDigits(int n) {
         if (n == 0) {
             return 1;
         }
-        int cnt = 0;
-        while (n > 0) {
-            cnt++;
-            n /= 10;
-        }
-        return cnt;
+        return static_cast<int>(log10(n)) + 1;
     }
 };
 ```
